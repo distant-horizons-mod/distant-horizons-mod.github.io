@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Distant Horizons Minecraft Mod Download | Extreme Render Distance Without FPS Loss</title>
+
+<meta name="description" content="Download Distant Horizons for Minecraft. LOD system renders distant terrain at extreme distances (256+ chunks) with minimal performance impact. Fabric, Forge, and NeoForge support.">
+
+<meta name="keywords" content="Distant Horizons, Distant Horizons Mod, Minecraft LOD Mod, Extreme Render Distance, Distant Horizons Download, Minecraft Far View, Level of Detail Mod">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="Distant Horizons Minecraft Mod">
+<meta name="theme-color" content="#0a1a1a">
+
+<link rel="canonical" href="https://distant-horizons-mod.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Distant Horizons Minecraft Mod Download">
+<meta property="og:description" content="Extreme render distances with LOD. See thousands of blocks without losing FPS.">
+<meta property="og:url" content="https://distant-horizons-mod.github.io/">
+<meta property="og:image" content="https://distant-horizons-mod.github.io/preview.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Distant Horizons Minecraft Mod Download">
+<meta name="twitter:description" content="LOD rendering for extreme view distances in Minecraft.">
+<meta name="twitter:image" content="https://distant-horizons-mod.github.io/preview.jpg">
+
+<!-- Schema -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"Distant Horizons",
+  "applicationCategory":"GameApplication",
+  "operatingSystem":"Windows 10, Windows 11",
+  "description":"Distant Horizons is a Minecraft mod that implements a Level of Detail system to render distant terrain at extreme distances without harming performance.",
+  "offers":{
+    "@type":"Offer",
+    "price":"0",
+    "priceCurrency":"USD"
+  },
+  "url":"https://distant-horizons-mod.github.io/"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#0a1a1a;
+  color:#ffffff;
+  overflow-x:hidden;
+  line-height:1.8;
+}
+
+body::before{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#06b6d435,transparent 70%);
+  top:-250px;
+  left:-250px;
+  z-index:-1;
+}
+
+body::after{
+  content:'';
+  position:fixed;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle,#14b8a635,transparent 70%);
+  bottom:-250px;
+  right:-250px;
+  z-index:-1;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+header{
+  position:sticky;
+  top:0;
+  z-index:999;
+  backdrop-filter:blur(18px);
+  background:rgba(10,26,26,.8);
+  border-bottom:1px solid rgba(6,182,212,.15);
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 0;
+}
+
+.logo{
+  font-size:1.8rem;
+  font-weight:900;
+  background:linear-gradient(to right,#22d3ee,#2dd4bf);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:28px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#a5f3fc;
+  font-weight:500;
+  transition:.3s;
+}
+
+.nav-links a:hover{
+  color:#ffffff;
+}
+
+.download-btn{
+  background:linear-gradient(135deg,#0891b2,#0d9488);
+  padding:14px 24px;
+  border-radius:14px;
+  color:#fff !important;
+  font-weight:700;
+  box-shadow:0 10px 30px rgba(8,145,178,.35);
+}
+
+.hero{
+  min-height:95vh;
+  display:flex;
+  align-items:center;
+  text-align:center;
+  padding:100px 0;
+}
+
+.hero h1{
+  font-size:4.8rem;
+  line-height:1.05;
+  margin-bottom:25px;
+  font-weight:900;
+}
+
+.gradient{
+  background:linear-gradient(to right,#22d3ee,#2dd4bf);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  max-width:950px;
+  margin:auto;
+  color:#cbd5e1;
+  font-size:1.15rem;
+}
+
+.hero-buttons{
+  margin-top:40px;
+  display:flex;
+  gap:18px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:18px 32px;
+  border-radius:18px;
+  text-decoration:none;
+  font-weight:800;
+  transition:.3s;
+}
+
+.primary{
+  background:linear-gradient(135deg,#0891b2,#0d9488);
+  color:#fff;
+  box-shadow:0 20px 40px rgba(8,145,178,.35);
+}
+
+.secondary{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.08);
+  color:#fff;
+}
+
+.btn:hover{
+  transform:translateY(-4px);
+}
+
+.stats{
+  margin-top:70px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.stat-card{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(6,182,212,.15);
+  border-radius:24px;
+  padding:35px;
+  backdrop-filter:blur(12px);
+  transition:.3s;
+}
+
+.stat-card:hover{
+  transform:translateY(-5px);
+  border-color:#06b6d4;
+}
+
+.stat-card h3{
+  font-size:2rem;
+  margin-bottom:10px;
+  background:linear-gradient(to right,#22d3ee,#2dd4bf);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.stat-card p{
+  color:#94a3b8;
+  font-size:0.9rem;
+}
+
+section{
+  padding:100px 0;
+}
+
+.section-title{
+  text-align:center;
+  font-size:2.8rem;
+  margin-bottom:20px;
+  font-weight:900;
+}
+
+.section-sub{
+  text-align:center;
+  color:#cbd5e1;
+  max-width:900px;
+  margin:auto auto 60px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:24px;
+}
+
+.feature{
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(6,182,212,.15);
+  border-radius:24px;
+  padding:35px;
+  transition:.3s;
+}
+
+.feature:hover{
+  transform:translateY(-5px);
+  border-color:#2dd4bf;
+}
+
+.feature h3{
+  margin-bottom:18px;
+  font-size:1.35rem;
+  color:#67e8f9;
+}
+
+.feature p{
+  color:#cbd5e1;
+}
+
+.steps{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:24px;
+}
+
+.step{
+  position:relative;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(6,182,212,.15);
+  border-radius:24px;
+  padding:35px;
+}
+
+.step span{
+  position:absolute;
+  top:15px;
+  right:20px;
+  font-size:3rem;
+  font-weight:900;
+  color:rgba(6,182,212,.15);
+}
+
+.step h3{
+  margin-bottom:12px;
+  font-size:1.1rem;
+  color:#67e8f9;
+}
+
+.step p{
+  color:#cbd5e1;
+  font-size:0.95rem;
+}
+
+.faq{
+  max-width:900px;
+  margin:auto;
+}
+
+.faq-item{
+  margin-bottom:18px;
+  border-radius:18px;
+  overflow:hidden;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(6,182,212,.15);
+}
+
+.faq-question{
+  padding:24px;
+  cursor:pointer;
+  font-weight:700;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:#67e8f9;
+}
+
+.faq-answer{
+  max-height:0;
+  overflow:hidden;
+  transition:.4s;
+  padding:0 24px;
+  color:#cbd5e1;
+}
+
+.faq-item.active .faq-answer{
+  max-height:300px;
+  padding:0 24px 24px;
+}
+
+footer{
+  padding:50px 0;
+  border-top:1px solid rgba(6,182,212,.15);
+  text-align:center;
+  color:#64748b;
+}
+
+.sticky-download{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  z-index:999;
+}
+
+.sticky-download a{
+  text-decoration:none;
+  color:#fff;
+  font-weight:800;
+  padding:18px 28px;
+  border-radius:18px;
+  background:linear-gradient(135deg,#0891b2,#0d9488);
+  display:inline-block;
+  box-shadow:0 15px 40px rgba(8,145,178,.35);
+  animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.05);}
+  100%{transform:scale(1);}
+}
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:3rem;
+  }
+
+  .nav-links{
+    display:none;
+  }
+
+  .section-title{
+    font-size:2rem;
+  }
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+Distant Horizons
+</div>
+
+<div class="nav-links">
+
+<a href="#features">Features</a>
+<a href="#install">Install</a>
+<a href="#faq">FAQ</a>
+
+<a href="https://a777.lt/rt92hv" class="download-btn">
+Download
+</a>
+
+</div>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<h1>
+Download <span class="gradient">Distant Horizons</span><br>
+For Minecraft
+</h1>
+
+<p>
+Distant Horizons is a free and open-source mod for Minecraft that adds a Level of Detail (LOD) system, rendering distant terrain as simplified low-resolution models. This lets you see thousands of blocks into the distance while keeping your vanilla render distance low and your frame rate high. Instead of struggling to render every block at extreme distances, Distant Horizons shows you the shape of mountains, the outline of forests, and the location of your base from across the world. It is currently in beta but has become essential for players who love exploring and building in wide-open worlds.
+</p>
+
+<div class="hero-buttons">
+
+<a href="https://a777.lt/rt92hv" class="btn primary">
+Download Distant Horizons
+</a>
+
+<a href="#features" class="btn secondary">
+Explore Features
+</a>
+
+</div>
+
+<div class="stats">
+
+<div class="stat-card">
+<h3>256+</h3>
+<p>Chunk Render Distance</p>
+</div>
+
+<div class="stat-card">
+<h3>LOD</h3>
+<p>Level of Detail Rendering</p>
+</div>
+
+<div class="stat-card">
+<h3>Fabric</h3>
+<p>Forge & NeoForge Support</p>
+</div>
+
+<div class="stat-card">
+<h3>Free</h3>
+<p>Open Source & LGPL-3.0</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="features">
+
+<div class="container">
+
+<h2 class="section-title">
+Distant Horizons Features
+</h2>
+
+<p class="section-sub">
+Distant Horizons does not simply increase Minecraft's render distance. It replaces how distant terrain is drawn, using a separate rendering pipeline designed for efficiency at extreme ranges.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Extreme Render Distance</h3>
+
+<p>
+By default, Distant Horizons renders 256 chunks wide, but it can be configured up to 4096 chunks. At those distances, you can see entire mountain ranges, distant oceans, and the layout of the land around you. Vanilla render distance can stay at 8-12 for performance.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Variable Detail Levels</h3>
+
+<p>
+Terrain closer to you is rendered at higher detail, while distant terrain uses simpler models. The transition between detail levels is smooth, and the performance savings are substantial. You get the information you need without the cost of full-detail rendering.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Works with Modded Terrain</h3>
+
+<p>
+Distant Horizons is compatible with modded terrain generators like Terralith. Distant mountains and biomes from other mods appear correctly in the LOD system, so you can use it in heavily modded worlds.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Multiplayer Support</h3>
+
+<p>
+If Distant Horizons is installed only on your client, LOD data is saved between sessions, but you must explore areas to generate it. If the server also has the mod, LOD data is sent automatically to connected players who have Distant Generation enabled, so you can see distant terrain immediately.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Shader Compatibility (Limited)</h3>
+
+<p>
+Distant Horizons 2.1.0+ works with Iris 1.7+ and shaders built with DH support in mind. OptiFine partially works with forward-rendered shaders. Older DH versions (2.0 and below) do not work with Iris at all.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>GPU-Accelerated Rendering</h3>
+
+<p>
+Distant Horizons uses OpenGL or Vulkan for graphics rendering, taking advantage of your GPU for the LOD pipeline. This keeps the CPU free for game logic and other tasks.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+What Is Distant Horizons?
+</h2>
+
+<p class="section-sub">
+Distant Horizons is not a shader, a texture pack, or a simple render-distance tweak. It is a separate rendering system that runs alongside Minecraft's vanilla renderer, filling in the space beyond your normal view distance with simplified geometry.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Level of Detail Rendering</h3>
+
+<p>
+The core idea is simple: the farther away something is, the less detail it needs. Distant Horizons builds a separate database of terrain data and renders it at progressively lower resolutions as distance increases. This is how it achieves extreme view distances without melting your GPU.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Beta Status</h3>
+
+<p>
+Distant Horizons entered Beta on November 17, 2024. It is more stable than the earlier Alpha phase, but crashes and bugs are still possible. The developers recommend using it with caution and reporting issues on the project's GitLab.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>RAM Considerations</h3>
+
+<p>
+Distant Horizons uses 2-4 GB more RAM than vanilla Minecraft at higher settings. Recent updates have significantly reduced memory requirements, and the mod can run with as little as 2-4 GB allocated to Minecraft depending on CPU settings.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="install">
+
+<div class="container">
+
+<h2 class="section-title">
+How To Install Distant Horizons
+</h2>
+
+<p class="section-sub">
+Installation is standard for Minecraft mods, but version matching is especially important with Distant Horizons. The mod supports specific Minecraft versions only and will not work across minor version differences.
+</p>
+
+<div class="steps">
+
+<div class="step">
+
+<span>1</span>
+
+<h3>Check Your Version</h3>
+
+<p>
+Distant Horizons supports a wide range of versions, but version matching is strict. A build for 1.18.1 will not work on 1.18.2. Check the download page for your exact Minecraft version and loader.
+</p>
+
+</div>
+
+<div class="step">
+
+<span>2</span>
+
+<h3>Download The Mod</h3>
+
+<p>
+Get Distant Horizons from Modrinth or CurseForge. For MC 1.20.6 and newer, Fabric and NeoForge are in the same jar. For MC 1.20.4 and older, Forge and Fabric are in the same jar.
+</p>
+
+</div>
+
+<div class="step">
+
+<span>3</span>
+
+<h3>Place in Mods Folder</h3>
+
+<p>
+Drop the .jar file into your Minecraft mods folder. If you run a server and want LOD data sent to clients automatically, install Distant Horizons on the server as well.
+</p>
+
+</div>
+
+<div class="step">
+
+<span>4</span>
+
+<h3>Adjust Settings</h3>
+
+<p>
+After launching, lower your vanilla render distance to 8-12. Then open the Distant Horizons config menu and set your desired LOD distance. The mod handles the rest automatically.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Why Distant Horizons Is Popular
+</h2>
+
+<p class="section-sub">
+Distant Horizons solves a problem that has bothered Minecraft players for years: the world is huge, but you can only see a tiny fraction of it at once.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Transformative Visual Experience</h3>
+
+<p>
+Seeing a mountain range stretching to the horizon, or spotting a distant village from a hilltop, changes how you experience Minecraft's world. Distant Horizons makes the game feel vast in a way that vanilla render distance never could.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Performance-First Design</h3>
+
+<p>
+Unlike simply cranking up render distance, Distant Horizons is designed to maintain playable performance. By rendering distant terrain at lower detail, it achieves view distances that would otherwise bring any system to its knees.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Active Development</h3>
+
+<p>
+The Distant Horizons team releases frequent updates with bug fixes, performance improvements, and compatibility patches. Recent updates added server support, reduced memory usage, and improved Iris shader compatibility.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Common Distant Horizons Problems
+</h2>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Stuttering After Installation</h3>
+
+<p>
+Lower your vanilla render distance to 8-12. Distant Horizons works best when vanilla rendering is kept low and the LOD system handles the distance. Also try increasing allocated RAM and using a concurrent garbage collector like ZGC.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Shaders Not Working</h3>
+
+<p>
+Distant Horizons only works with certain shaders. Iris support requires DH 2.1.0+ and Iris 1.7+, and the shader pack itself must be built with DH support. OptiFine has partial support for forward-rendered shaders. DH 2.0 and older do not work with Iris at all.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>LODs Not Loading</h3>
+
+<p>
+If you are on a multiplayer server without the mod installed server-side, you must explore areas yourself to generate LOD data. If the server has the mod, ensure Distant Generation is enabled in the server config. Also check that your DH database is not corrupted.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Is Distant Horizons Safe?
+</h2>
+
+<p class="section-sub">
+Distant Horizons is open-source, actively developed, and widely used. It does not modify world data on disk or affect gameplay mechanics.
+</p>
+
+<div class="grid">
+
+<div class="feature">
+
+<h3>Open Source</h3>
+
+<p>
+Distant Horizons is licensed under LGPL-3.0 and its source code is available on GitLab. The community can inspect it, and the project has a public issue tracker for bug reports.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>No Gameplay Impact</h3>
+
+<p>
+Distant Horizons only affects rendering. It does not change world generation, mob behavior, block mechanics, or any other gameplay system. It renders distant terrain that already exists; it does not create or alter it.
+</p>
+
+</div>
+
+<div class="feature">
+
+<h3>Beta Status Awareness</h3>
+
+<p>
+The mod is in beta and may have bugs or crashes. Back up your worlds before installing, and be prepared for occasional issues. The developers are transparent about this status and actively work on stability.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="faq">
+
+<div class="container">
+
+<h2 class="section-title">
+Frequently Asked Questions
+</h2>
+
+<div class="faq">
+
+<div class="faq-item">
+
+<div class="faq-question">
+Is Distant Horizons free?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+Yes. Distant Horizons is completely free and open-source under the LGPL-3.0 license. There are no premium versions or paid features.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+Does Distant Horizons work with shaders?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+Only with certain shaders. Iris support requires DH 2.1.0+ and Iris 1.7+, and the shader pack must be specifically built with DH support. OptiFine has partial support for forward-rendered shaders. Older DH versions do not work with Iris.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+Do I need Distant Horizons on my server?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+For the best experience, yes. If only your client has it, you must explore areas yourself to generate LOD data. If the server also has DH, LOD data is sent to you automatically. There is also a separate Bukkit plugin for server-side support.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<div class="faq-question">
+Will Distant Horizons lower my FPS?
+<span>+</span>
+</div>
+
+<div class="faq-answer">
+Not if configured correctly. Distant Horizons is designed to improve performance by letting you lower your vanilla render distance. If you keep vanilla render distance high and also enable DH, you may experience performance issues. Lower vanilla to 8-12 for best results.
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Disclaimer
+</h2>
+
+<div class="feature" style="max-width:1000px;margin:auto;">
+
+<p>
+Distant Horizons is an independent open-source mod developed by the Distant Horizons Team. This website is an informational resource and is not the official Distant Horizons project page. For official downloads and documentation, visit the Distant Horizons GitLab repository or its Modrinth and CurseForge pages.
+</p>
+
+<br>
+
+<p>
+Minecraft is a trademark of Mojang Studios. Users are responsible for how they use Distant Horizons and for ensuring compatibility with their specific Minecraft version, mod loader, and other installed mods.
+</p>
+
+<br>
+
+<p>
+Distant Horizons is currently in beta. Performance, stability, and compatibility may vary. The information provided on this website is for informational purposes only.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<p>
+© 2026 Distant Horizons Guide. Independent resource. Not affiliated with the Distant Horizons Team or Mojang.
+</p>
+
+</div>
+
+</footer>
+
+<div class="sticky-download">
+
+<a href="https://a777.lt/rt92hv">
+Download Distant Horizons
+</a>
+
+</div>
+
+<script>
+
+const faqItems = document.querySelectorAll('.faq-item');
+
+faqItems.forEach(item => {
+
+item.addEventListener('click', () => {
+
+item.classList.toggle('active');
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
